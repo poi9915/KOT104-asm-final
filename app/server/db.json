@@ -1,0 +1,157 @@
+{
+  "users": [
+    {
+      "id": "7880f026-b2e6-4f00-b7d4-0ed80b32e874",
+      "address": "",
+      "email": "e@gmail.com",
+      "name": "poizz",
+      "password": "123456",
+      "phone": ""
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Modern Laptop Desk",
+      "description": "A sturdy and stylish desk for your laptop.",
+      "price": 150,
+      "imageUrl": "https://picsum.photos/id/1/200/300",
+      "rating": 4.5,
+      "reviewCount": 10
+    },
+    {
+      "id": "2",
+      "name": "Ergonomic Office Chair",
+      "description": "Comfortable chair designed for long working hours.",
+      "price": 250.5,
+      "imageUrl": "https://picsum.photos/id/2/200/300",
+      "rating": 4.7,
+      "reviewCount": 25
+    },
+    {
+      "id": "3",
+      "name": "Wooden Bookshelf",
+      "description": "Classic wooden bookshelf with 5 tiers.",
+      "price": 89.99,
+      "imageUrl": "https://picsum.photos/id/3/200/300",
+      "rating": 4.2,
+      "reviewCount": 15
+    },
+    {
+      "id": "4",
+      "name": "Ceramic Coffee Mug",
+      "description": "Handcrafted ceramic mug for your morning coffee.",
+      "price": 12,
+      "imageUrl": "https://picsum.photos/id/4/200/300",
+      "rating": 4.8,
+      "reviewCount": 50
+    },
+    {
+      "id": "5",
+      "name": "Bluetooth Speaker",
+      "description": "Portable speaker with high-quality sound.",
+      "price": 45,
+      "imageUrl": "https://picsum.photos/id/5/200/300",
+      "rating": 4.3,
+      "reviewCount": 30
+    },
+    {
+      "id": "6",
+      "name": "Wireless Mouse",
+      "description": "Smooth and responsive wireless mouse.",
+      "price": 25,
+      "imageUrl": "https://picsum.photos/id/6/200/300",
+      "rating": 4.6,
+      "reviewCount": 40
+    },
+    {
+      "id": "7",
+      "name": "Mechanical Keyboard",
+      "description": "Tactile mechanical keyboard for typing enthusiasts.",
+      "price": 120,
+      "imageUrl": "https://picsum.photos/id/7/200/300",
+      "rating": 4.9,
+      "reviewCount": 60
+    },
+    {
+      "id": "8",
+      "name": "Desk Lamp",
+      "description": "Adjustable desk lamp with LED lighting.",
+      "price": 35,
+      "imageUrl": "https://picsum.photos/id/8/200/300",
+      "rating": 4.4,
+      "reviewCount": 20
+    },
+    {
+      "id": "9",
+      "name": "Notebook Journal",
+      "description": "Premium paper notebook for your ideas.",
+      "price": 15,
+      "imageUrl": "https://picsum.photos/id/9/200/300",
+      "rating": 4.7,
+      "reviewCount": 18
+    },
+    {
+      "id": "10",
+      "name": "Fountain Pen",
+      "description": "Elegant fountain pen for smooth writing.",
+      "price": 50,
+      "imageUrl": "https://picsum.photos/id/10/200/300",
+      "rating": 4.8,
+      "reviewCount": 12
+    },
+    {
+      "id": "11",
+      "name": "Landscape Painting",
+      "description": "Beautiful landscape painting for wall decor.",
+      "price": 200,
+      "imageUrl": "https://picsum.photos/id/11/200/300",
+      "rating": 4.5,
+      "reviewCount": 5
+    },
+    {
+      "id": "12",
+      "name": "Succulent Plant",
+      "description": "Artificial succulent plant in a pot.",
+      "price": 10,
+      "imageUrl": "https://picsum.photos/id/12/200/300",
+      "rating": 4.6,
+      "reviewCount": 22
+    },
+    {
+      "id": "13",
+      "name": "Wall Clock",
+      "description": "Minimalist wall clock with silent movement.",
+      "price": 40,
+      "imageUrl": "https://picsum.photos/id/13/200/300",
+      "rating": 4.3,
+      "reviewCount": 14
+    },
+    {
+      "id": "14",
+      "name": "Throw Pillow",
+      "description": "Soft throw pillow for your sofa.",
+      "price": 18,
+      "imageUrl": "https://picsum.photos/id/14/200/300",
+      "rating": 4.7,
+      "reviewCount": 35
+    },
+    {
+      "id": "15",
+      "name": "Area Rug",
+      "description": "Soft and durable area rug for living room.",
+      "price": 150,
+      "imageUrl": "https://picsum.photos/id/15/200/300",
+      "rating": 4.4,
+      "reviewCount": 8
+    }
+  ],
+  "carts": [
+    {
+      "id": "1",
+      "products": [
+      ],
+      "userId": 1
+    }
+  ]
+}
